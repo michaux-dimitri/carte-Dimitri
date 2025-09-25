@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:VOIZEUX;Noël;;;
+FN:Noël VOIZEUX
+TEL;TYPE=work,voice:0380526337
+TEL;TYPE=cell,voice:0684822857
+EMAIL;TYPE=work:voizeux@ppg.com
+URL:https://seigneuriegautgier.com
+END:VCARD
