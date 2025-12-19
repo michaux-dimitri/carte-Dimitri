@@ -1,9 +1,7 @@
 BEGIN:VCARD
 VERSION:3.0
-N:Michaux;Dimitri;;;
+N:Dimitri;Michaux;;;
 FN:Dimitri Michaux
-TEL;TYPE=CELL:+33786269824
-EMAIL:dimitri89400@hotmail.com
-URL:https://www.instagram.com/dim_mch/
-URL:https://www.linkedin.com/
+TEL;TYPE=CELL:0786269824
+EMAIL;TYPE=WORK:dimitri89400@HOTMAIL.com
 END:VCARD
